@@ -1,0 +1,471 @@
+{
+ "note": "Records read and checked by the agent on 2026-12-27. verification.official_page = the organiser's own page was fetched and returned HTTP 200; source_page = the announcement page was read; link_check_only = only reachability checked.",
+ "jobs": [
+  {
+   "id": "egbank-credit-school",
+   "title": "EGBANK Assistant Analyst – Credit School Program 2026",
+   "title_ar": "مساعد محلل – برنامج مدرسة الائتمان",
+   "org": "EGBANK (Egyptian Gulf Bank)",
+   "location": "Cairo, Egypt",
+   "location_key": "cairo",
+   "arrangement": "onsite",
+   "experience": "Entry level / fresh graduate",
+   "skills": [
+    "Credit analysis",
+    "Financial statements",
+    "Excel",
+    "Banking"
+   ],
+   "salary": null,
+   "deadline": null,
+   "deadline_note": "Rolling application; no closing date published on the announcement.",
+   "eligibility": "Fresh graduates; banking/credit school track. Confirm full criteria on the bank's application page.",
+   "description": "Assistant analyst intake through EGBANK's credit school, an entry route into corporate/retail credit analysis. Announcement published by Tadrebk with a direct link to the bank's SuccessFactors application system.",
+   "apply_url": "https://career2.successfactors.eu/career?career_ns=job_listing&company=egyptiangu",
+   "source_name": "Tadrebk",
+   "source_url": "https://www.tadrebk.com/2026/10/egbank-assistant-analyst-credit-school.html",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "Credit",
+    "Banking",
+    "Cairo"
+   ]
+  },
+  {
+   "id": "beltone-academy-winter-2027",
+   "title": "Beltone Academy Discover Winter Internship 2027",
+   "title_ar": "تدريب بلتون أكاديمي الشتوي 2027",
+   "org": "Beltone Academy (Beltone Financial)",
+   "location": "Cairo, Egypt",
+   "location_key": "cairo",
+   "arrangement": "onsite",
+   "experience": "University students and fresh graduates",
+   "skills": [
+    "Finance",
+    "Investment",
+    "Financial analysis",
+    "Excel"
+   ],
+   "salary": null,
+   "deadline": null,
+   "deadline_note": "Programme runs 2 or 4 weeks during January 2027; applications handled on the academy site.",
+   "eligibility": "Students and graduates; finance tracks across the academy's departments.",
+   "description": "Winter internship at Beltone's academy: a short, structured finance internship (2 or 4 weeks in January 2027) covering investment banking, research and related finance functions. Application is through the academy's own careers page.",
+   "apply_url": "https://beltone-academy.com/careers/internship",
+   "source_name": "Tadrebk",
+   "source_url": "https://www.tadrebk.com/2026/11/beltone-academy-discover-winter.html",
+   "verified_at": "2026-12-27",
+   "verification": "official_page",
+   "status": "open",
+   "tags": [
+    "Investment",
+    "Internship",
+    "Cairo"
+   ]
+  },
+  {
+   "id": "ey-tax-gcr-2027",
+   "title": "EY Egypt Tax – GCR Graduate Program 2027",
+   "title_ar": "برنامج خريجي الضرائب – EY مصر 2027",
+   "org": "EY Egypt",
+   "location": "Cairo, Egypt",
+   "location_key": "cairo",
+   "arrangement": "onsite",
+   "experience": "Final-year students and graduates",
+   "skills": [
+    "Accounting",
+    "Tax",
+    "IFRS",
+    "Excel",
+    "Reporting"
+   ],
+   "salary": null,
+   "deadline": null,
+   "deadline_note": "Graduate programme intake; the application page holds the live closing date.",
+   "eligibility": "Graduates in accounting/finance/business; EY's own application page lists the exact criteria.",
+   "description": "EY's Global Compliance and Reporting (GCR) graduate programme in Egypt: tax compliance, reporting and advisory work with a Big Four training path. Apply through EY's global careers system.",
+   "apply_url": "https://eyglobal.yello.co/jobs/cPLrK6vggiU5eg4VoA0Chg?locale=en",
+   "source_name": "Tadrebk",
+   "source_url": "https://www.tadrebk.com/2026/11/ey-egypt-tax-gcr-graduate-program-2027.html",
+   "verified_at": "2026-12-27",
+   "verification": "official_page",
+   "status": "open",
+   "tags": [
+    "Tax",
+    "Big Four",
+    "Graduate program"
+   ]
+  },
+  {
+   "id": "mercedes-accounting-intern",
+   "title": "Mercedes-Benz Egypt – Accounting Intern (1 year)",
+   "title_ar": "تدريب محاسبة لمدة سنة – مرسيدس بنز مصر",
+   "org": "Mercedes-Benz Egypt",
+   "location": "Cairo, Egypt",
+   "location_key": "cairo",
+   "arrangement": "onsite",
+   "experience": "Student / fresh graduate",
+   "skills": [
+    "Accounting",
+    "Excel",
+    "Reporting",
+    "IFRS"
+   ],
+   "salary": null,
+   "deadline": null,
+   "deadline_note": "Open until filled on the company's careers site.",
+   "eligibility": "Accounting/finance students or graduates; see the posting for the exact requirements.",
+   "description": "One-year accounting internship at Mercedes-Benz Egypt: day-to-day accounting, reconciliations and reporting support inside a multinational finance team.",
+   "apply_url": "https://jobs.mercedes-benz.com/en/accounting-intern-1-year-247606-mer0004av4",
+   "source_name": "Tadrebk",
+   "source_url": "https://www.tadrebk.com/2026/11/mercedes-benz-egypt-accounting.html",
+   "verified_at": "2026-12-27",
+   "verification": "official_page",
+   "status": "open",
+   "tags": [
+    "Accounting",
+    "Multinational",
+    "Internship"
+   ]
+  },
+  {
+   "id": "panda-junior-accountant",
+   "title": "Panda Egypt – Junior Accountant (fresh graduates)",
+   "title_ar": "محاسب مبتدئ – بنده مصر",
+   "org": "Panda Retail Company (Savola)",
+   "location": "Egypt",
+   "location_key": "egypt",
+   "arrangement": "onsite",
+   "experience": "Fresh graduate, no prior experience required",
+   "skills": [
+    "Accounting",
+    "Excel",
+    "Financial reporting",
+    "Cost accounting"
+   ],
+   "salary": null,
+   "deadline": null,
+   "deadline_note": "No closing date published; apply through the announcement page.",
+   "eligibility": "Bachelor of Commerce / accounting or equivalent. The announcement states no previous experience is required.",
+   "description": "Junior accountant role at Panda Egypt aimed at fresh graduates: general accounting entries, cost accounting support and reporting. The announcement lists the required qualifications and how to send the application.",
+   "apply_url": "https://www.careergypt.com/2026/12/panda-egypt-junior-accountant.html",
+   "source_name": "CareerGypt",
+   "source_url": "https://www.careergypt.com/2026/12/panda-egypt-junior-accountant.html",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "Accounting",
+    "Entry level",
+    "Retail"
+   ]
+  },
+  {
+   "id": "raya-fpa-specialist",
+   "title": "Raya IT – FP&A Specialist (Financial Planning & Analysis)",
+   "title_ar": "أخصائي التخطيط والتحليل المالي – راية",
+   "org": "Raya Information Technology",
+   "location": "Egypt",
+   "location_key": "egypt",
+   "arrangement": "onsite",
+   "experience": "Specialist level – prior experience expected",
+   "skills": [
+    "FP&A",
+    "Budgeting",
+    "Forecasting",
+    "Excel",
+    "Power BI"
+   ],
+   "salary": null,
+   "deadline": null,
+   "deadline_note": "Announced on 26 Dec 2026 via the Egyincs channel; closing date not stated.",
+   "eligibility": "Finance/accounting background with analysis experience; the posting's full criteria sit in the channel announcement.",
+   "description": "FP&A specialist opening at Raya IT: budgeting, forecasting and management reporting. Published through the Egyincs opportunities channel with the application contact in the post.",
+   "apply_url": "https://t.me/egyincs/10629",
+   "source_name": "Egyincs (Telegram)",
+   "source_url": "https://t.me/egyincs/10629",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "FP&A",
+    "Corporate finance"
+   ]
+  },
+  {
+   "id": "nstc-taiwan-2027",
+   "title": "NSTC International Internship Program 2027 (Taiwan)",
+   "title_ar": "برنامج التدريب الدولي NSTC تايوان 2027",
+   "org": "National Science and Technology Council, Taiwan",
+   "location": "Taiwan",
+   "location_key": "international",
+   "arrangement": "onsite",
+   "experience": "Undergraduate / graduate students",
+   "skills": [
+    "Research",
+    "Data analysis"
+   ],
+   "salary": "Paid internship (stipend stated on the programme page)",
+   "deadline": "2027-12-31",
+   "deadline_note": "Programme page lists the cycle closing date; verify the exact round on the official site.",
+   "eligibility": "International students; see the programme page for nationality and field rules.",
+   "description": "Government-run international internship in Taiwan for students, with a stipend. Travel and accommodation rules apply for an Egyptian applicant: the programme is paid but not a full scholarship, so the location rule flags it.",
+   "apply_url": "https://www.opportunitiescircle.com/nstc-international-internship/",
+   "source_name": "Opportunities Circle",
+   "source_url": "https://www.opportunitiescircle.com/nstc-international-internship/",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "International",
+    "Internship",
+    "Paid"
+   ]
+  }
+ ],
+ "scholarships": [
+  {
+   "id": "st-andrews-global-fellowship",
+   "title": "University of St Andrews Global Fellowship 2027-28",
+   "org": "University of St Andrews",
+   "country": "United Kingdom",
+   "location": "St Andrews, UK",
+   "duration": "Up to 4 weeks (28-day visit)",
+   "deadline": "2027-03-01",
+   "eligibility_egypt": "Open to applicants of all nationalities, including Egypt, who hold a doctoral degree.",
+   "academic_req": "Doctoral degree held by the application deadline; research must align with the university's strengths.",
+   "age_req": "None stated",
+   "language_req": "English (research environment)",
+   "documents": [
+    "Research proposal / collaboration plan",
+    "CV",
+    "Doctoral degree evidence",
+    "Referee details"
+   ],
+   "funding": {
+    "class": "1",
+    "label": "Fully funded",
+    "evidence": "Official scheme page and the announcement: stipend of GBP 1,000 for a 28-day visit, return economy airfare arranged and funded by the university.",
+    "covers": {
+     "fees": true,
+     "airfare": true,
+     "accommodation": "covered through the visit stipend per the scheme page",
+     "stipend": true
+    }
+   },
+   "description": "Short research fellowship at a UK university with a stipend and funded return airfare. Strong funding, but it requires a doctorate, so it does not fit an undergraduate finance student today.",
+   "apply_url": "https://www.st-andrews.ac.uk/research/global-fellowship-scheme/global-fellows/",
+   "source_name": "Opportunities Circle",
+   "source_url": "https://www.opportunitiescircle.com/university-of-st-andrews-global-fellowship/",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "Fellowship",
+    "UK",
+    "Research"
+   ]
+  },
+  {
+   "id": "fusep-ustc-2027",
+   "title": "FuSEP Summer Exchange Program 2027 (USTC, China)",
+   "org": "University of Science and Technology of China (USTC)",
+   "country": "China",
+   "location": "Hefei, China",
+   "duration": "6 weeks (23 June – 30 July 2027)",
+   "deadline": "2027-03-20",
+   "eligibility_egypt": "Open to students worldwide, including Egypt, who completed at least two years of undergraduate study.",
+   "academic_req": "At least two years of undergraduate study in a relevant major by the start of the programme.",
+   "age_req": "None stated",
+   "language_req": "English",
+   "documents": [
+    "Online application form",
+    "Transcript",
+    "Passport copy",
+    "Recommendation (as the application requires)"
+   ],
+   "funding": {
+    "class": "2",
+    "label": "Fully funded with conditions",
+    "evidence": "The programme waives tuition, registration and on-campus housing fees. Airfare and living costs are not stated as covered, so it is not classified as fully funded for travel purposes.",
+    "covers": {
+     "fees": true,
+     "airfare": false,
+     "accommodation": true,
+     "stipend": false
+    }
+   },
+   "description": "Six-week research summer school at USTC with tuition, registration and campus housing waived. Travel to China is not funded by the programme as published, so the travel rule blocks it unless the student covers airfare.",
+   "apply_url": "https://fusep.ustc.edu.cn/apply",
+   "source_name": "Opportunities Circle",
+   "source_url": "https://www.opportunitiescircle.com/fusep-summer-exchange-program-in-china/",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "Summer school",
+    "China",
+    "Research"
+   ]
+  },
+  {
+   "id": "sophie-germain-2027",
+   "title": "Sophie Germain Scholarship 2027 (France)",
+   "org": "French mathematics foundation (per programme listing)",
+   "country": "France",
+   "location": "France",
+   "duration": "Master's programme duration",
+   "deadline": "2027-01-31",
+   "eligibility_egypt": "Open to international students applying to the listed master's programmes, including Egyptians.",
+   "academic_req": "Bachelor's degree and admission to one of the eligible master's programmes.",
+   "age_req": "None stated",
+   "language_req": "French or English depending on the programme",
+   "documents": [
+    "Bachelor's transcript",
+    "CV",
+    "Motivation letter",
+    "Programme admission"
+   ],
+   "funding": {
+    "class": "4",
+    "label": "Partially funded",
+    "evidence": "The listing classifies the scholarship as partially funded; it does not state that all necessary costs are covered.",
+    "covers": {
+     "fees": "partial",
+     "airfare": false,
+     "accommodation": false,
+     "stipend": "partial"
+    }
+   },
+   "description": "Partial scholarship for master's study in France. Not a full-funding route: tuition and living costs are only partly covered, so it needs a personal budget.",
+   "apply_url": "https://www.opportunitiescircle.com/sophie-germain-scholarship/",
+   "source_name": "Opportunities Circle",
+   "source_url": "https://www.opportunitiescircle.com/sophie-germain-scholarship/",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "Masters",
+    "France",
+    "Partial"
+   ]
+  },
+  {
+   "id": "global-ugrad-2027",
+   "title": "Global Undergraduate Exchange Program (Global UGRAD) 2027-28",
+   "org": "US Department of State (announced via Scholars4Dev)",
+   "country": "United States",
+   "location": "United States",
+   "duration": "One academic semester",
+   "deadline": "2027-01-11",
+   "eligibility_egypt": "Programme is open to students from participating countries; Egypt's participation must be confirmed on the official exchange page.",
+   "academic_req": "Undergraduate students with at least one semester remaining.",
+   "age_req": "None stated",
+   "language_req": "English",
+   "documents": [
+    "Online application",
+    "Transcripts",
+    "Passport copy",
+    "Essays",
+    "Recommendations"
+   ],
+   "funding": {
+    "class": "5",
+    "label": "Funding unknown / not verified",
+    "evidence": "The aggregator describes the programme as fully funded, but the official US State Department page blocked automated reads (HTTP 403), so funding is not verified against an official source.",
+    "covers": {
+     "fees": "unverified",
+     "airfare": "unverified",
+     "accommodation": "unverified",
+     "stipend": "unverified"
+    }
+   },
+   "description": "US government undergraduate exchange semester. Widely described as fully funded, but this build could not read the official page to confirm the coverage, so it is labelled unverified rather than fully funded.",
+   "apply_url": "https://www.scholars4dev.com/global-undergraduate-exchange-program-global-ugrad/",
+   "source_name": "Scholars4Dev",
+   "source_url": "https://www.scholars4dev.com/global-undergraduate-exchange-program-global-ugrad/",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "Exchange",
+    "USA",
+    "Unverified funding"
+   ]
+  },
+  {
+   "id": "nti-digital-egypt-youth",
+   "title": "NTI Digital Egypt Youth – HireReady 2027",
+   "title_ar": "شباب مصر الرقمية – الجاهز للتوظيف 2027",
+   "org": "National Telecom Institute (NTI), Egypt",
+   "country": "Egypt",
+   "location": "Egypt",
+   "duration": "4 months, starting 9 January 2027",
+   "deadline": "2026-12-25",
+   "eligibility_egypt": "Egyptian university graduates from the last five years.",
+   "academic_req": "University graduate (any recent cohort).",
+   "age_req": "None stated",
+   "language_req": "Arabic and English",
+   "documents": [
+    "National ID",
+    "Graduation certificate",
+    "CV"
+   ],
+   "funding": {
+    "class": "3",
+    "label": "Tuition / participation fee covered only",
+    "evidence": "The programme is free of charge and pays a monthly allowance during the training, but it is an in-country training programme with no travel component.",
+    "covers": {
+     "fees": true,
+     "airfare": false,
+     "accommodation": false,
+     "stipend": "monthly allowance during training"
+    }
+   },
+   "description": "Free four-month government training programme with practical company placement and a monthly allowance. The application window closed on 25 December 2026, so it is kept as an expired record for reference.",
+   "apply_url": "https://www.careergypt.com/2026/12/nti-digital-egypt-youth.html",
+   "source_name": "CareerGypt",
+   "source_url": "https://www.careergypt.com/2026/12/nti-digital-egypt-youth.html",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "expired",
+   "tags": [
+    "Egypt",
+    "Training",
+    "Closed"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "qnb-credit-course-2026",
+   "type": "event",
+   "title": "QNB Egypt In-House Credit Course 2026",
+   "title_ar": "كورس الائتمان الداخلي – QNB مصر",
+   "org": "QNB Egypt",
+   "location": "Cairo, Egypt",
+   "location_key": "cairo",
+   "mode": "On-site",
+   "start": null,
+   "end": null,
+   "duration_days": 1,
+   "fee": "Free",
+   "deadline": null,
+   "eligibility": "Announced for candidates interested in credit; check the announcement for the exact audience.",
+   "description": "In-house credit training course run by QNB Egypt, published as a training opportunity for finance and banking candidates.",
+   "apply_url": "https://www.tadrebk.com/2026/11/qnb-egypt-in-house-credit-course-2026.html",
+   "source_name": "Tadrebk",
+   "source_url": "https://www.tadrebk.com/2026/11/qnb-egypt-in-house-credit-course-2026.html",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "Credit",
+    "Banking",
+    "Cairo"
+   ]
+  }
+ ]
+}
