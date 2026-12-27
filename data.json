@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T00:12:56+00:00",
+  "generated_at": "2026-12-27T03:53:59+00:00",
   "curated_at": "2026-12-27T01:45:00+02:00",
   "generator": "Finance Career Hub research pipeline v1",
   "sources_count": 11,
-  "curated_count": 12,
-  "discovered_count": 25
+  "curated_count": 17,
+  "discovered_count": 26
  },
  "opportunities": [
   {
@@ -229,6 +229,102 @@
     "International",
     "Internship",
     "Paid"
+   ]
+  },
+  {
+   "id": "fao-internship-2026",
+   "title": "FAO Internship Programme 2026-2027",
+   "title_ar": "برنامج التدريب الصيفي في منظمة الفاو",
+   "org": "Food and Agriculture Organization of the United Nations (FAO)",
+   "location": "FAO offices worldwide (candidates placed in their country of residence where possible)",
+   "location_key": "international",
+   "arrangement": "onsite",
+   "experience": "Students and recent graduates",
+   "skills": [
+    "Analysis",
+    "Reporting",
+    "Excel",
+    "English"
+   ],
+   "salary": "Monthly stipend up to USD 700 for interns not funded by their university",
+   "deadline": "2026-12-31",
+   "deadline_note": "The regional advertisement currently open closes 31 December 2026.",
+   "eligibility": "Egyptians may apply: Egypt is an FAO member state. Degree from an institution listed in the WHED database, plus the age, language and residence conditions in the call. Candidates must hold a valid residence status in the country of assignment.",
+   "description": "Internship at a UN agency, 3-11 months, with a monthly stipend capped at USD 700 for interns who are not funded by their university or a sponsor. Placements are arranged, where possible, in the intern's own country or country of residence. No fees are charged at any stage.",
+   "apply_url": "https://jobs.fao.org/",
+   "source_name": "CareerGypt",
+   "source_url": "https://www.careergypt.com/2026/11/fao-internship-programme.html",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "UN",
+    "International",
+    "Paid internship"
+   ]
+  },
+  {
+   "id": "cactus-internship-2027",
+   "title": "CaCTüS Internship 2027 (Max Planck, Germany)",
+   "title_ar": "تدريب كاكتوس في ألمانيا 2027",
+   "org": "Max Planck Institute (CaCTüS programme)",
+   "location": "Tübingen, Germany",
+   "location_key": "international",
+   "arrangement": "onsite",
+   "experience": "Undergraduates with at least four completed semesters; no doctorate started",
+   "skills": [
+    "Research",
+    "Data analysis",
+    "Python",
+    "Statistics"
+   ],
+   "salary": "EUR 1,350 per month plus travel cost reimbursement",
+   "deadline": null,
+   "deadline_note": "Fixed dates 1 July to 30 September 2027; application through the programme site (registration page for the 2027 round).",
+   "eligibility": "Open to students of all nationalities, with priority for applicants from low- and middle-income countries. Applicants must not have started a doctorate and must have completed at least four university semesters before July 2027.",
+   "description": "Three-month paid research internship in Germany: EUR 1,350 monthly stipend covering living costs, housing and health insurance, plus travel cost reimbursement and help arranging accommodation. Visa fees and embassy travel costs are not covered.",
+   "apply_url": "https://cactus-apply.tue.mpg.de/registration/cactus-2027",
+   "source_name": "CareerGypt",
+   "source_url": "https://www.careergypt.com/2026/11/cactus-internship-max-planck-germany.html",
+   "verified_at": "2026-12-27",
+   "verification": "official_page",
+   "status": "open",
+   "tags": [
+    "Germany",
+    "Research",
+    "Paid internship"
+   ]
+  },
+  {
+   "id": "raya-explore-winter-2027",
+   "title": "Raya Explore Winter Internship 2027 (Finance track)",
+   "title_ar": "التدريب الشتوي في راية 2027 – مسار المالية",
+   "org": "Raya Holding / Raya Information Technology",
+   "location": "Cairo, Egypt",
+   "location_key": "cairo",
+   "arrangement": "onsite",
+   "experience": "University students and fresh graduates",
+   "skills": [
+    "Finance",
+    "Accounting",
+    "Excel",
+    "Reporting"
+   ],
+   "salary": "Paid internship (amount not published)",
+   "deadline": null,
+   "deadline_note": "One-month programme during January 2027; applications through Raya's official careers portal.",
+   "eligibility": "University students or qualified fresh graduates. Seven tracks are advertised, including a Finance and Accounting track.",
+   "description": "One-month paid winter internship with a dedicated Finance and Accounting track covering daily finance operations and accounting processes inside the company. Apply through Raya's careers portal and pick the track.",
+   "apply_url": "https://www.careergypt.com/2026/12/blog-post.html",
+   "source_name": "CareerGypt",
+   "source_url": "https://www.careergypt.com/2026/12/blog-post.html",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "Finance",
+    "Internship",
+    "Cairo"
    ]
   }
  ],
@@ -473,79 +569,201 @@
     "Training",
     "Closed"
    ]
+  },
+  {
+   "id": "bristol-think-big-2027",
+   "title": "University of Bristol Think Big Scholarships 2027",
+   "org": "University of Bristol",
+   "country": "United Kingdom",
+   "location": "Bristol, UK",
+   "duration": "Up to 4 years (undergraduate) or 1 year (postgraduate)",
+   "deadline": "2027-03-19",
+   "eligibility_egypt": "Open to international students including Egyptians, applying to eligible in-person undergraduate or postgraduate courses.",
+   "academic_req": "Admission to an eligible Bristol programme; one application form covers the international awards you qualify for.",
+   "age_req": "None stated",
+   "language_req": "English (programme requirement)",
+   "documents": [
+    "Programme application",
+    "Scholarship application form",
+    "Academic transcripts",
+    "English test result"
+   ],
+   "funding": {
+    "class": "4",
+    "label": "Partially funded",
+    "evidence": "The award is applied to tuition fees only; living costs are not covered, and the published amount varies by award. Deadline 19 March 2027, 13:00 UK time.",
+    "covers": {
+     "fees": "partial",
+     "airfare": false,
+     "accommodation": false,
+     "stipend": false
+    }
+   },
+   "description": "Tuition-fee scholarship for international students at a UK university. Useful only with separate funding for living costs and travel, so it is classified as partially funded.",
+   "apply_url": "https://www.bristol.ac.uk/international/fees-finance/scholarships/",
+   "source_name": "Opportunities Circle",
+   "source_url": "https://www.opportunitiescircle.com/think-big-scholarships-in-uk/",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "UK",
+    "Partial",
+    "Undergraduate"
+   ]
+  },
+  {
+   "id": "edinburgh-online-mba-diversity-2027",
+   "title": "Edinburgh Online MBA Diversity Scholarships 2027",
+   "org": "University of Edinburgh Business School",
+   "country": "United Kingdom (online)",
+   "location": "Online",
+   "duration": "Online MBA programme",
+   "deadline": "2027-02-17",
+   "eligibility_egypt": "Open to international applicants to the online MBA who can show academic excellence, professional achievement and a commitment to inclusion.",
+   "academic_req": "Admission to the Edinburgh online MBA; professional experience expected for an MBA.",
+   "age_req": "None stated",
+   "language_req": "English",
+   "documents": [
+    "MBA application",
+    "Scholarship form",
+    "CV",
+    "Personal statement"
+   ],
+   "funding": {
+    "class": "4",
+    "label": "Partially funded",
+    "evidence": "The award is paid directly toward tuition fees; it does not cover living costs or travel. Deadline 17 February 2027, 23:59.",
+    "covers": {
+     "fees": "partial",
+     "airfare": false,
+     "accommodation": false,
+     "stipend": false
+    }
+   },
+   "description": "Partial tuition scholarship for the online MBA. No travel needed because the programme is online, but it is an MBA aimed at experienced professionals, so it does not fit a current undergraduate.",
+   "apply_url": "https://www.business-school.ed.ac.uk/scholarships/online-mba-diversity",
+   "source_name": "Opportunities Circle",
+   "source_url": "https://www.opportunitiescircle.com/edinburgh-online-mba-diversity-scholarships/",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "UK",
+    "Online",
+    "Partial"
+   ]
   }
  ],
  "discovered": [
   {
-   "id": "seo-6a3bc8",
+   "id": "2027-090aac",
    "type": "job",
-   "title": "كيف تصبح خبير SEO؟ المهارات والرواتب والكورسات",
+   "title": "وظائف البريد المصري 2027 | الشروط وكيفية التقديم ورابط الوظائف",
    "org": "CareerGypt",
-   "location": "Not stated",
-   "location_key": "unknown",
+   "location": "Remote",
+   "location_key": "remote",
    "deadline": null,
-   "apply_url": "https://www.careergypt.com/2026/12/how-to-become-seo-expert.html",
+   "apply_url": "https://www.careergypt.com/2026/12/egypt-post-jobs.html",
    "source_name": "CareerGypt",
-   "source_url": "https://www.careergypt.com/2026/12/how-to-become-seo-expert.html",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "source_url": "https://www.careergypt.com/2026/12/egypt-post-jobs.html",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
    "verify_info": 200,
-   "summary": "دليل تعلم تحسين محركات البحث والبدء في العمل بالمجال أصبح تحسين محركات البحث (Search Engine Optimization – SEO) من المهارات المهمة في مجال التسويق الرقمي لأنه يساعد المواقع والشركات على الوصول إلى الأشخاص الذين يبحثون عن منتجاتها أو خدماتها أو المعلومات التي تقدمها. ولا يقتصر العمل في SEO على اختيار",
+   "summary": "آخر أخبار تعيينات البريد المصري والتخصصات المطلوبة وشروط القبول وطريقة متابعة مسابقات التوظيف الرسمية تعد وظائف البريد المصري من الفرص التي يبحث عنها الكثير من خريجي الجامعات خاصة الراغبين في العمل بالقطاع الحكومي واكتساب خبرة في الخدمات البريدية والمصرفية وخدمة العملاء ومع تزايد البحث عن وظائف البر",
+   "funding_class": "5",
+   "funding_evidence": "No funding statement found in the source text.",
+   "skills": [],
+   "experience": "Entry level / student"
+  },
+  {
+   "id": "10-4b5d15",
+   "type": "job",
+   "title": "كيف تحصل على وظيفة عن بعد بالدولار من مصر؟ أفضل 10 مواقع",
+   "org": "CareerGypt",
+   "location": "Remote",
+   "location_key": "remote",
+   "deadline": null,
+   "apply_url": "https://www.careergypt.com/2026/12/remote-jobs-dollar-from-egypt.html",
+   "source_name": "CareerGypt",
+   "source_url": "https://www.careergypt.com/2026/12/remote-jobs-dollar-from-egypt.html",
+   "verified_at": "2026-12-27T03:53:59+00:00",
+   "verification": "link_check_only",
+   "status": "unknown",
+   "url_ok": true,
+   "verify_info": 200,
+   "summary": "دليل العمل أونلاين للمصريين وأهم الوظائف المطلوبة ومواقع التوظيف العالمية وطرق استلام الأرباح إذا كنت تبحث عن شغل على النت بالدولار أو ترغب في العمل مع شركة أجنبية دون السفر خارج مصر فهناك فرص حقيقية للعمل عن بُعد في مجالات مثل البرمجة وخدمة العملاء والتسويق الرقمي والتصميم وتحليل البيانات والكتابة ",
    "funding_class": "5",
    "funding_evidence": "No funding statement found in the source text.",
    "skills": [],
    "experience": "Not stated"
   },
   {
-   "id": "hrbp-trainee-leoni-egypt-b24869",
-   "type": "job",
-   "title": "وظيفة HRBP Trainee في شركة ليوني مصر بعقد سنوي | LEONI Egypt",
+   "id": "oracle-agentic-ai-48d5d3",
+   "type": "event",
+   "title": "كورس وشهادة أوراكل المجانية في وكلاء الذكاء الاصطناعي | Oracle Agentic AI",
    "org": "CareerGypt",
    "location": "Remote",
    "location_key": "remote",
    "deadline": null,
-   "apply_url": "https://www.careergypt.com/2026/12/leoni-egypt-hrbp-trainee-job.html",
+   "apply_url": "https://www.careergypt.com/2026/12/oracle-agentic-ai-foundations-free-course.html",
    "source_name": "CareerGypt",
-   "source_url": "https://www.careergypt.com/2026/12/leoni-egypt-hrbp-trainee-job.html",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "source_url": "https://www.careergypt.com/2026/12/oracle-agentic-ai-foundations-free-course.html",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
    "verify_info": 200,
-   "summary": "فرصة في مجال الموارد البشرية بمدينة نصر بخبرة 6 أشهر ومهارات Excel وPower BI تعلن شركة ليوني مصر (LEONI Egypt) عن حاجتها إلى متدرب في مجال شراكة أعمال الموارد البشرية (HRBP Trainee) للعمل بدوام كامل بموجب عقد سنوي في مقر الشركة بمدينة نصر بالقاهرة تستهدف الوظيفة الحاصلين على مؤهل جامعي في الموارد ال",
+   "summary": "تعلم Agentic AI باستخدام LangChain وMCP واحصل على شهادة Oracle مجانًا تقدم Oracle University مسارا تعليميا مجانيا بعنوان Become an Oracle Agentic AI Foundations Associate يهدف إلى تعليم أساسيات وكلاء الذكاء الاصطناعي (AI Agents) وكيفية تصميمها وتطويرها باستخدام مجموعة من التقنيات الحديثة مثل LangCha",
    "funding_class": "5",
    "funding_evidence": "No funding statement found in the source text.",
-   "skills": [
-    "excel",
-    "power bi"
-   ],
+   "skills": [],
    "experience": "Entry level / student"
   },
   {
-   "id": "sap-egypt-young-professionals-program-2027-1b00a6",
+   "id": "openlearn-34eefd",
    "type": "event",
-   "title": "SAP Egypt Young Professionals Program 2027",
-   "org": "Tadrebk",
-   "location": "Egypt",
-   "location_key": "egypt",
+   "title": "تعلم اللغة الإسبانية مجانًا أونلاين مع شهادة من OpenLearn",
+   "org": "CareerGypt",
+   "location": "Remote",
+   "location_key": "remote",
    "deadline": null,
-   "apply_url": "https://www.tadrebk.com/2026/10/sap-egypt-young-professionals-program.html",
-   "source_name": "Tadrebk",
-   "source_url": "https://www.tadrebk.com/2026/10/sap-egypt-young-professionals-program.html",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "apply_url": "https://www.careergypt.com/2026/12/learn-spanish-free-openlearn.html",
+   "source_name": "CareerGypt",
+   "source_url": "https://www.careergypt.com/2026/12/learn-spanish-free-openlearn.html",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
    "verify_info": 200,
-   "summary": "Internship Description The SAP Young Professionals Program is a free initiative delivered by the Digital Skills Center of SAP. The program, which lasts for 2 months, is designed to give recent graduates the certifications and soft skills required to begin a career as an SAP Associate Consultant. At ",
+   "summary": "3 كورسات مجانية للمبتدئين بإجمالي 22 ساعة دراسة وشهادة مشاركة بعد الإكمال توفر منصة OpenLearn التابعة للجامعة المفتوحة البريطانية (The Open University) مجموعة من الدورات المجانية لتعلم اللغة الإسبانية عبر الإنترنت وهي مناسبة للأشخاص الذين يرغبون في بدء تعلم اللغة من الصفر أو تطوير مهاراتهم في المحاد",
    "funding_class": "5",
    "funding_evidence": "No funding statement found in the source text.",
-   "skills": [
-    "sap",
-    "analysis"
-   ],
+   "skills": [],
+   "experience": "Entry level / student"
+  },
+  {
+   "id": "p-g-finance-winter-internship-summit-undergrads-2027-fc806b",
+   "type": "event",
+   "title": "P&G Finance Winter Internship Summit – Undergrads 2027",
+   "org": "Tadrebk",
+   "location": "Cairo / Giza, Egypt",
+   "location_key": "cairo",
+   "deadline": null,
+   "apply_url": "https://www.tadrebk.com/2026/11/pg-finance-winter-internship.html",
+   "source_name": "Tadrebk",
+   "source_url": "https://www.tadrebk.com/2026/11/pg-finance-winter-internship.html",
+   "verified_at": "2026-12-27T03:53:59+00:00",
+   "verification": "link_check_only",
+   "status": "unknown",
+   "url_ok": true,
+   "verify_info": 200,
+   "summary": "Internship Description P&G Winter Internship Summit is your gate to P&G winter internship but this year we decided to make it differently. We are bringing to you a unique opportunity to experience the life of a P&G Manager. Gaining real-life experience by solving challenging business cases. Join us ",
+   "funding_class": "5",
+   "funding_evidence": "No funding statement found in the source text.",
+   "skills": [],
    "experience": "Entry level / student"
   },
   {
@@ -559,7 +777,7 @@
    "apply_url": "https://t.me/egyincs/10630",
    "source_name": "Egyincs (Telegram)",
    "source_url": "https://t.me/egyincs/10630",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -581,7 +799,7 @@
    "apply_url": "https://t.me/egyincs/10631",
    "source_name": "Egyincs (Telegram)",
    "source_url": "https://t.me/egyincs/10631",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -603,7 +821,7 @@
    "apply_url": "https://t.me/egyincs/10639",
    "source_name": "Egyincs (Telegram)",
    "source_url": "https://t.me/egyincs/10639",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -625,7 +843,7 @@
    "apply_url": "https://t.me/egyincs/10640",
    "source_name": "Egyincs (Telegram)",
    "source_url": "https://t.me/egyincs/10640",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -647,7 +865,7 @@
    "apply_url": "https://t.me/egyincs/10641",
    "source_name": "Egyincs (Telegram)",
    "source_url": "https://t.me/egyincs/10641",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -671,7 +889,7 @@
    "apply_url": "https://t.me/egyincs/10644",
    "source_name": "Egyincs (Telegram)",
    "source_url": "https://t.me/egyincs/10644",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -693,7 +911,7 @@
    "apply_url": "https://t.me/egyincs/10646",
    "source_name": "Egyincs (Telegram)",
    "source_url": "https://t.me/egyincs/10646",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -715,7 +933,7 @@
    "apply_url": "https://t.me/egyterns/4223",
    "source_name": "EgyTerns (Telegram)",
    "source_url": "https://t.me/egyterns/4223",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -737,7 +955,7 @@
    "apply_url": "https://t.me/egyterns/4227",
    "source_name": "EgyTerns (Telegram)",
    "source_url": "https://t.me/egyterns/4227",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -759,7 +977,7 @@
    "apply_url": "https://t.me/egyterns/4228",
    "source_name": "EgyTerns (Telegram)",
    "source_url": "https://t.me/egyterns/4228",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -781,7 +999,7 @@
    "apply_url": "https://t.me/egyterns/4229",
    "source_name": "EgyTerns (Telegram)",
    "source_url": "https://t.me/egyterns/4229",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -805,7 +1023,7 @@
    "apply_url": "https://t.me/egyterns/4230",
    "source_name": "EgyTerns (Telegram)",
    "source_url": "https://t.me/egyterns/4230",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -827,7 +1045,7 @@
    "apply_url": "https://t.me/egyterns/4236",
    "source_name": "EgyTerns (Telegram)",
    "source_url": "https://t.me/egyterns/4236",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -849,7 +1067,7 @@
    "apply_url": "https://t.me/egyterns/4237",
    "source_name": "EgyTerns (Telegram)",
    "source_url": "https://t.me/egyterns/4237",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -873,7 +1091,7 @@
    "apply_url": "https://t.me/egyterns/4240",
    "source_name": "EgyTerns (Telegram)",
    "source_url": "https://t.me/egyterns/4240",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -895,7 +1113,7 @@
    "apply_url": "https://www.opportunitiesforafricans.com/the-access-bank-entry-level-graduate-trainee-program-eltp-retail-2027/",
    "source_name": "Opportunities For Africans",
    "source_url": "https://www.opportunitiesforafricans.com/the-access-bank-entry-level-graduate-trainee-program-eltp-retail-2027/",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -917,7 +1135,7 @@
    "apply_url": "https://www.opportunitiesforafricans.com/national-treasury-internship-programme-2027/",
    "source_name": "Opportunities For Africans",
    "source_url": "https://www.opportunitiesforafricans.com/national-treasury-internship-programme-2027/",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -939,7 +1157,7 @@
    "apply_url": "https://www.opportunitiescircle.com/arden-university-online-courses/",
    "source_name": "Opportunities Circle",
    "source_url": "https://www.opportunitiescircle.com/arden-university-online-courses/",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -953,30 +1171,6 @@
    "experience": "Not stated"
   },
   {
-   "id": "edinburgh-online-mba-diversity-scholarships-2027-in-uk-ef38a9",
-   "type": "scholarship",
-   "title": "Edinburgh Online MBA Diversity Scholarships 2027 in UK",
-   "org": "Opportunities Circle",
-   "location": "Not stated",
-   "location_key": "unknown",
-   "deadline": null,
-   "apply_url": "https://www.opportunitiescircle.com/edinburgh-online-mba-diversity-scholarships/",
-   "source_name": "Opportunities Circle",
-   "source_url": "https://www.opportunitiescircle.com/edinburgh-online-mba-diversity-scholarships/",
-   "verified_at": "2026-12-27T00:12:56+00:00",
-   "verification": "link_check_only",
-   "status": "unknown",
-   "url_ok": true,
-   "verify_info": 200,
-   "summary": "Are you looking for an MBA scholarship to study in UK ? If yes, then the Edinburgh Online MBA Diversity Scholarships 2027 are an excellent opportunity for professionals from around the world. The University of Edinburgh Business School is offering these scholarships to outstanding applicants who hav",
-   "funding_class": "5",
-   "funding_evidence": "Mentions some costs but no official statement that all necessary costs are covered.",
-   "skills": [
-    "excel"
-   ],
-   "experience": "Entry level / student"
-  },
-  {
    "id": "morgan-stanley-taiwan-internship-2027-b54c47",
    "type": "job",
    "title": "Morgan Stanley Taiwan Internship 2027",
@@ -987,7 +1181,7 @@
    "apply_url": "https://www.opportunitiescircle.com/morgan-stanley-taiwan-internship/",
    "source_name": "Opportunities Circle",
    "source_url": "https://www.opportunitiescircle.com/morgan-stanley-taiwan-internship/",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -1011,7 +1205,7 @@
    "apply_url": "https://www.scholars4dev.com/scholarships-in-denmark-for-international-students/",
    "source_name": "Scholars4Dev",
    "source_url": "https://www.scholars4dev.com/scholarships-in-denmark-for-international-students/",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -1035,7 +1229,7 @@
    "apply_url": "https://www.scholars4dev.com/scholarships-in-netherlandsfor-international-students/",
    "source_name": "Scholars4Dev",
    "source_url": "https://www.scholars4dev.com/scholarships-in-netherlandsfor-international-students/",
-   "verified_at": "2026-12-27T00:12:56+00:00",
+   "verified_at": "2026-12-27T03:53:59+00:00",
    "verification": "link_check_only",
    "status": "unknown",
    "url_ok": true,
@@ -1057,7 +1251,7 @@
    "http": 200,
    "items": 40,
    "error": null,
-   "checked_at": "2026-12-27T00:12:56+00:00"
+   "checked_at": "2026-12-27T03:53:59+00:00"
   },
   {
    "id": "tadrebk",
@@ -1068,7 +1262,7 @@
    "http": 200,
    "items": 20,
    "error": null,
-   "checked_at": "2026-12-27T00:12:56+00:00"
+   "checked_at": "2026-12-27T03:53:59+00:00"
   },
   {
    "id": "egyincs",
@@ -1079,7 +1273,7 @@
    "http": 200,
    "items": 20,
    "error": null,
-   "checked_at": "2026-12-27T00:12:56+00:00"
+   "checked_at": "2026-12-27T03:53:59+00:00"
   },
   {
    "id": "egyterns",
@@ -1090,7 +1284,7 @@
    "http": 200,
    "items": 20,
    "error": null,
-   "checked_at": "2026-12-27T00:12:56+00:00"
+   "checked_at": "2026-12-27T03:53:59+00:00"
   },
   {
    "id": "opportunitydesk",
@@ -1101,7 +1295,7 @@
    "http": 200,
    "items": 10,
    "error": null,
-   "checked_at": "2026-12-27T00:12:56+00:00"
+   "checked_at": "2026-12-27T03:53:59+00:00"
   },
   {
    "id": "opportunitiesforafricans",
@@ -1112,7 +1306,7 @@
    "http": 200,
    "items": 10,
    "error": null,
-   "checked_at": "2026-12-27T00:12:56+00:00"
+   "checked_at": "2026-12-27T03:53:59+00:00"
   },
   {
    "id": "opportunitiescircle",
@@ -1123,7 +1317,7 @@
    "http": 200,
    "items": 10,
    "error": null,
-   "checked_at": "2026-12-27T00:12:56+00:00"
+   "checked_at": "2026-12-27T03:53:59+00:00"
   },
   {
    "id": "opportunitiescorners",
@@ -1134,7 +1328,7 @@
    "http": 200,
    "items": 6,
    "error": null,
-   "checked_at": "2026-12-27T00:12:56+00:00"
+   "checked_at": "2026-12-27T03:53:59+00:00"
   },
   {
    "id": "scholars4dev",
@@ -1145,7 +1339,7 @@
    "http": 200,
    "items": 10,
    "error": null,
-   "checked_at": "2026-12-27T00:12:56+00:00"
+   "checked_at": "2026-12-27T03:53:59+00:00"
   },
   {
    "id": "gnews_scholarships",
@@ -1154,9 +1348,9 @@
    "hint": "News index of funded programs open to Egyptians",
    "status": "ok",
    "http": 200,
-   "items": 9,
+   "items": 10,
    "error": null,
-   "checked_at": "2026-12-27T00:12:56+00:00"
+   "checked_at": "2026-12-27T03:53:59+00:00"
   },
   {
    "id": "gnews_events",
@@ -1165,105 +1359,105 @@
    "hint": "News index of finance events in Egypt",
    "status": "ok",
    "http": 200,
-   "items": 67,
+   "items": 68,
    "error": null,
-   "checked_at": "2026-12-27T00:12:56+00:00"
+   "checked_at": "2026-12-27T03:53:59+00:00"
   }
  ],
  "research_log": [
   {
-   "run_at": "2026-12-27T00:12:56+00:00",
+   "run_at": "2026-12-27T03:53:59+00:00",
    "source": "careergypt",
    "status": "ok",
    "items": 40,
    "error": null
   },
   {
-   "run_at": "2026-12-27T00:12:56+00:00",
+   "run_at": "2026-12-27T03:53:59+00:00",
    "source": "tadrebk",
    "status": "ok",
    "items": 20,
    "error": null
   },
   {
-   "run_at": "2026-12-27T00:12:56+00:00",
+   "run_at": "2026-12-27T03:53:59+00:00",
    "source": "egyincs",
    "status": "ok",
    "items": 20,
    "error": null
   },
   {
-   "run_at": "2026-12-27T00:12:56+00:00",
+   "run_at": "2026-12-27T03:53:59+00:00",
    "source": "egyterns",
    "status": "ok",
    "items": 20,
    "error": null
   },
   {
-   "run_at": "2026-12-27T00:12:56+00:00",
+   "run_at": "2026-12-27T03:53:59+00:00",
    "source": "opportunitydesk",
    "status": "ok",
    "items": 10,
    "error": null
   },
   {
-   "run_at": "2026-12-27T00:12:56+00:00",
+   "run_at": "2026-12-27T03:53:59+00:00",
    "source": "opportunitiesforafricans",
    "status": "ok",
    "items": 10,
    "error": null
   },
   {
-   "run_at": "2026-12-27T00:12:56+00:00",
+   "run_at": "2026-12-27T03:53:59+00:00",
    "source": "opportunitiescircle",
    "status": "ok",
    "items": 10,
    "error": null
   },
   {
-   "run_at": "2026-12-27T00:12:56+00:00",
+   "run_at": "2026-12-27T03:53:59+00:00",
    "source": "opportunitiescorners",
    "status": "ok",
    "items": 6,
    "error": null
   },
   {
-   "run_at": "2026-12-27T00:12:56+00:00",
+   "run_at": "2026-12-27T03:53:59+00:00",
    "source": "scholars4dev",
    "status": "ok",
    "items": 10,
    "error": null
   },
   {
-   "run_at": "2026-12-27T00:12:56+00:00",
+   "run_at": "2026-12-27T03:53:59+00:00",
    "source": "gnews_scholarships",
    "status": "ok",
-   "items": 9,
+   "items": 10,
    "error": null
   },
   {
-   "run_at": "2026-12-27T00:12:56+00:00",
+   "run_at": "2026-12-27T03:53:59+00:00",
    "source": "gnews_events",
    "status": "ok",
-   "items": 67,
+   "items": 68,
    "error": null
   },
   {
-   "run_at": "2026-12-27T00:12:56+00:00",
+   "run_at": "2026-12-27T03:53:59+00:00",
    "source": "eventbrite",
    "status": "failed",
    "items": 0,
    "error": "HTTP Error 405: Not Allowed"
   },
   {
-   "run_at": "2026-12-27T00:12:56+00:00",
+   "run_at": "2026-12-27T03:53:59+00:00",
    "source": "eventbrite",
    "status": "failed",
    "items": 0,
    "error": "HTTP Error 405: Not Allowed"
   },
   {
-   "run_at": "2026-12-27T00:12:56+00:00",
+   "run_at": "2026-12-27T03:53:59+00:00",
    "source": "eventbrite",
    "status": "failed",
    "items": 0,
