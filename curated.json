@@ -223,6 +223,102 @@
     "Internship",
     "Paid"
    ]
+  },
+  {
+   "id": "fao-internship-2026",
+   "title": "FAO Internship Programme 2026-2027",
+   "title_ar": "برنامج التدريب الصيفي في منظمة الفاو",
+   "org": "Food and Agriculture Organization of the United Nations (FAO)",
+   "location": "FAO offices worldwide (candidates placed in their country of residence where possible)",
+   "location_key": "international",
+   "arrangement": "onsite",
+   "experience": "Students and recent graduates",
+   "skills": [
+    "Analysis",
+    "Reporting",
+    "Excel",
+    "English"
+   ],
+   "salary": "Monthly stipend up to USD 700 for interns not funded by their university",
+   "deadline": "2026-12-31",
+   "deadline_note": "The regional advertisement currently open closes 31 December 2026.",
+   "eligibility": "Egyptians may apply: Egypt is an FAO member state. Degree from an institution listed in the WHED database, plus the age, language and residence conditions in the call. Candidates must hold a valid residence status in the country of assignment.",
+   "description": "Internship at a UN agency, 3-11 months, with a monthly stipend capped at USD 700 for interns who are not funded by their university or a sponsor. Placements are arranged, where possible, in the intern's own country or country of residence. No fees are charged at any stage.",
+   "apply_url": "https://jobs.fao.org/",
+   "source_name": "CareerGypt",
+   "source_url": "https://www.careergypt.com/2026/11/fao-internship-programme.html",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "UN",
+    "International",
+    "Paid internship"
+   ]
+  },
+  {
+   "id": "cactus-internship-2027",
+   "title": "CaCTüS Internship 2027 (Max Planck, Germany)",
+   "title_ar": "تدريب كاكتوس في ألمانيا 2027",
+   "org": "Max Planck Institute (CaCTüS programme)",
+   "location": "Tübingen, Germany",
+   "location_key": "international",
+   "arrangement": "onsite",
+   "experience": "Undergraduates with at least four completed semesters; no doctorate started",
+   "skills": [
+    "Research",
+    "Data analysis",
+    "Python",
+    "Statistics"
+   ],
+   "salary": "EUR 1,350 per month plus travel cost reimbursement",
+   "deadline": null,
+   "deadline_note": "Fixed dates 1 July to 30 September 2027; application through the programme site (registration page for the 2027 round).",
+   "eligibility": "Open to students of all nationalities, with priority for applicants from low- and middle-income countries. Applicants must not have started a doctorate and must have completed at least four university semesters before July 2027.",
+   "description": "Three-month paid research internship in Germany: EUR 1,350 monthly stipend covering living costs, housing and health insurance, plus travel cost reimbursement and help arranging accommodation. Visa fees and embassy travel costs are not covered.",
+   "apply_url": "https://cactus-apply.tue.mpg.de/registration/cactus-2027",
+   "source_name": "CareerGypt",
+   "source_url": "https://www.careergypt.com/2026/11/cactus-internship-max-planck-germany.html",
+   "verified_at": "2026-12-27",
+   "verification": "official_page",
+   "status": "open",
+   "tags": [
+    "Germany",
+    "Research",
+    "Paid internship"
+   ]
+  },
+  {
+   "id": "raya-explore-winter-2027",
+   "title": "Raya Explore Winter Internship 2027 (Finance track)",
+   "title_ar": "التدريب الشتوي في راية 2027 – مسار المالية",
+   "org": "Raya Holding / Raya Information Technology",
+   "location": "Cairo, Egypt",
+   "location_key": "cairo",
+   "arrangement": "onsite",
+   "experience": "University students and fresh graduates",
+   "skills": [
+    "Finance",
+    "Accounting",
+    "Excel",
+    "Reporting"
+   ],
+   "salary": "Paid internship (amount not published)",
+   "deadline": null,
+   "deadline_note": "One-month programme during January 2027; applications through Raya's official careers portal.",
+   "eligibility": "University students or qualified fresh graduates. Seven tracks are advertised, including a Finance and Accounting track.",
+   "description": "One-month paid winter internship with a dedicated Finance and Accounting track covering daily finance operations and accounting processes inside the company. Apply through Raya's careers portal and pick the track.",
+   "apply_url": "https://www.careergypt.com/2026/12/blog-post.html",
+   "source_name": "CareerGypt",
+   "source_url": "https://www.careergypt.com/2026/12/blog-post.html",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "Finance",
+    "Internship",
+    "Cairo"
+   ]
   }
  ],
  "scholarships": [
@@ -435,6 +531,90 @@
     "Egypt",
     "Training",
     "Closed"
+   ]
+  },
+  {
+   "id": "bristol-think-big-2027",
+   "title": "University of Bristol Think Big Scholarships 2027",
+   "org": "University of Bristol",
+   "country": "United Kingdom",
+   "location": "Bristol, UK",
+   "duration": "Up to 4 years (undergraduate) or 1 year (postgraduate)",
+   "deadline": "2027-03-19",
+   "eligibility_egypt": "Open to international students including Egyptians, applying to eligible in-person undergraduate or postgraduate courses.",
+   "academic_req": "Admission to an eligible Bristol programme; one application form covers the international awards you qualify for.",
+   "age_req": "None stated",
+   "language_req": "English (programme requirement)",
+   "documents": [
+    "Programme application",
+    "Scholarship application form",
+    "Academic transcripts",
+    "English test result"
+   ],
+   "funding": {
+    "class": "4",
+    "label": "Partially funded",
+    "evidence": "The award is applied to tuition fees only; living costs are not covered, and the published amount varies by award. Deadline 19 March 2027, 13:00 UK time.",
+    "covers": {
+     "fees": "partial",
+     "airfare": false,
+     "accommodation": false,
+     "stipend": false
+    }
+   },
+   "description": "Tuition-fee scholarship for international students at a UK university. Useful only with separate funding for living costs and travel, so it is classified as partially funded.",
+   "apply_url": "https://www.bristol.ac.uk/international/fees-finance/scholarships/",
+   "source_name": "Opportunities Circle",
+   "source_url": "https://www.opportunitiescircle.com/think-big-scholarships-in-uk/",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "UK",
+    "Partial",
+    "Undergraduate"
+   ]
+  },
+  {
+   "id": "edinburgh-online-mba-diversity-2027",
+   "title": "Edinburgh Online MBA Diversity Scholarships 2027",
+   "org": "University of Edinburgh Business School",
+   "country": "United Kingdom (online)",
+   "location": "Online",
+   "duration": "Online MBA programme",
+   "deadline": "2027-02-17",
+   "eligibility_egypt": "Open to international applicants to the online MBA who can show academic excellence, professional achievement and a commitment to inclusion.",
+   "academic_req": "Admission to the Edinburgh online MBA; professional experience expected for an MBA.",
+   "age_req": "None stated",
+   "language_req": "English",
+   "documents": [
+    "MBA application",
+    "Scholarship form",
+    "CV",
+    "Personal statement"
+   ],
+   "funding": {
+    "class": "4",
+    "label": "Partially funded",
+    "evidence": "The award is paid directly toward tuition fees; it does not cover living costs or travel. Deadline 17 February 2027, 23:59.",
+    "covers": {
+     "fees": "partial",
+     "airfare": false,
+     "accommodation": false,
+     "stipend": false
+    }
+   },
+   "description": "Partial tuition scholarship for the online MBA. No travel needed because the programme is online, but it is an MBA aimed at experienced professionals, so it does not fit a current undergraduate.",
+   "apply_url": "https://www.business-school.ed.ac.uk/scholarships/online-mba-diversity",
+   "source_name": "Opportunities Circle",
+   "source_url": "https://www.opportunitiescircle.com/edinburgh-online-mba-diversity-scholarships/",
+   "verified_at": "2026-12-27",
+   "verification": "source_page",
+   "status": "open",
+   "tags": [
+    "UK",
+    "Online",
+    "Partial"
    ]
   }
  ],
