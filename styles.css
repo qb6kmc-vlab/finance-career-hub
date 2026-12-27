@@ -195,3 +195,5 @@ th{color:var(--gray);font-weight:600;font-size:.76rem}
 .stat .l{font-size:.82rem;color:var(--beige);align-self:end}
 .stat .s{font-size:.71rem;color:var(--gray-dim);align-self:start;margin-top:2px}
 @media (max-width:900px){ .stat{padding:12px 14px} .stat .k{font-size:1.45rem} }
+.bottom-nav{background:#081420;box-shadow:0 -8px 24px rgba(0,0,0,.45)}
+@media (max-width:900px){ .hero .cta .btn{padding:8px 12px;font-size:.82rem} }
