@@ -45,7 +45,7 @@ python3 research.py             # refresh the data
 
 ## Honest limits
 
-- Curated records are the 7 jobs, 9 events and 5 scholarships a human read; the machine-found records (about 25 per run) are labelled `link_check_only` until reviewed.
+- Curated records are the 10 jobs, 9 events and 7 scholarships a human read; the machine-found records (about 25 per run) are labelled `link_check_only` until reviewed.
 - Events coverage is mostly online; Egypt on-site events depend on sources that publish dates in readable HTML.
 - No email notifications (needs a mail provider). Notifications are in-app.
 - No accounts or cloud sync: data lives in the browser you use.
